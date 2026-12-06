@@ -1,0 +1,6 @@
+body { background: #f5f7fb; }
+.avatar { width: 44px; height: 44px; object-fit: cover; border-radius: 50%; }
+.avatar-lg { width: 140px; height: 140px; object-fit: cover; border-radius: 50%; }
+.page { max-width: 1100px; }
+.auth-card { max-width: 440px; }
+.d-contents { display: contents; }
